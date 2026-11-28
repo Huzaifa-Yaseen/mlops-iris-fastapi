@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mlops-iris-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    dockerfilePath: ./Dockerfile

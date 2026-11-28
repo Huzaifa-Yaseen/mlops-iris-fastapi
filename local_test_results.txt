@@ -1,0 +1,9 @@
+GET /: 200
+GET /health: 200
+GET /docs: 200
+GET /openapi.json: 200
+POST /predict: 200 {'prediction': 'setosa', 'class_id': 0, 'confidence': 1.0}
+POST /predict: 200 {'prediction': 'versicolor', 'class_id': 1, 'confidence': 0.98}
+POST /predict: 200 {'prediction': 'virginica', 'class_id': 2, 'confidence': 1.0}
+Invalid input: 422
+All 8 checks passed.
